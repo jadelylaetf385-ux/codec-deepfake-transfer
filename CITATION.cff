@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Leave-one-codec-family-out transfer of speech deepfake detectors under telephony, VoIP and media codecs and packet loss (code)"
+type: software
+license: MIT
+authors:
+  - family-names: Dawah
+    given-names: Abdulrahman Abdulkareem
+    affiliation: "Al-Ahliyya Amman University"
+  - family-names: Hassan
+    given-names: Mohammad R.
+    affiliation: "Al-Ahliyya Amman University"
+    orcid: "https://orcid.org/0000-0002-2635-2181"
+  - family-names: Al Sharah
+    given-names: Ashraf
+    affiliation: "Al-Balqa Applied University"
+  - family-names: Abbas
+    given-names: Abdulkareem Dawah
+    affiliation: "University of Al Maarif"

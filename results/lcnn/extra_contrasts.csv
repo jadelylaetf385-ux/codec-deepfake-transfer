@@ -1,0 +1,34 @@
+group,contrast,test,seeds,diff_pp,ci_lo_pp,ci_hi_pp,p_boot,n_boot,p_holm,significant_holm
+E21,no_NB - all,eval21 alaw,3,3.489,1.88,4.551,0.0,1000,0.0,True
+E21,no_NB_bw - no_NB,eval21 alaw,3,-2.244,-3.006,-0.624,0.0,1000,0.0,True
+E21,no_NB_bw - all,eval21 alaw,3,1.244,0.09,2.618,0.04,1000,0.6,False
+E21,no_NB - all,eval21 g722,3,-1.511,-2.144,-0.37,0.008,1000,0.152,False
+E21,no_NB_bw - no_NB,eval21 g722,3,0.578,-0.648,1.395,0.494,1000,1.0,False
+E21,no_NB_bw - all,eval21 g722,3,-0.933,-1.849,0.054,0.07,1000,0.84,False
+E21,no_NB - all,eval21 gsm,3,1.556,0.067,2.729,0.042,1000,0.6,False
+E21,no_NB_bw - no_NB,eval21 gsm,3,-1.356,-2.449,-0.009,0.05,1000,0.65,False
+E21,no_NB_bw - all,eval21 gsm,3,0.2,-1.082,1.308,0.73,1000,1.0,False
+E21,no_NB - all,eval21 none,3,-0.578,-1.311,0.65,0.468,1000,1.0,False
+E21,no_NB_bw - no_NB,eval21 none,3,-0.022,-1.232,0.889,0.692,1000,1.0,False
+E21,no_NB_bw - all,eval21 none,3,-0.6,-1.346,0.333,0.184,1000,1.0,False
+E21,no_NB - all,eval21 opus,3,-0.133,-1.183,0.707,0.592,1000,1.0,False
+E21,no_NB_bw - no_NB,eval21 opus,3,-0.178,-0.826,1.038,0.946,1000,1.0,False
+E21,no_NB_bw - all,eval21 opus,3,-0.311,-1.051,0.618,0.64,1000,1.0,False
+E21,no_NB - all,eval21 pstn,3,1.733,0.481,2.915,0.014,1000,0.238,False
+E21,no_NB_bw - no_NB,eval21 pstn,3,-1.378,-2.571,-0.253,0.012,1000,0.216,False
+E21,no_NB_bw - all,eval21 pstn,3,0.356,-0.905,1.257,0.716,1000,1.0,False
+E21,no_NB - all,eval21 ulaw,3,1.578,0.317,2.902,0.016,1000,0.256,False
+E21,no_NB_bw - no_NB,eval21 ulaw,3,-0.311,-2.083,0.848,0.518,1000,1.0,False
+E21,no_NB_bw - all,eval21 ulaw,3,1.267,-0.264,2.141,0.112,1000,1.0,False
+THR_BPCER,all_pl - all,eval19 pooled loss 0.0,3,0.15,0.007,0.3,0.038,1000,0.038,True
+THR_APCER,all_pl - all,eval19 pooled loss 0.0,3,-0.3,-0.564,-0.039,0.024,1000,0.024,True
+THR_HTER,all_pl - all,eval19 pooled loss 0.0,3,-0.075,-0.223,0.081,0.338,1000,1.0,False
+THR_BPCER,all_pl - all,eval19 pooled loss 0.05,3,-0.47,-0.75,-0.21,0.0,1000,0.0,True
+THR_APCER,all_pl - all,eval19 pooled loss 0.05,3,0.363,0.102,0.632,0.002,1000,0.004,True
+THR_HTER,all_pl - all,eval19 pooled loss 0.05,3,-0.053,-0.244,0.122,0.55,1000,1.0,False
+THR_BPCER,all_pl - all,eval19 pooled loss 0.1,3,-1.403,-1.879,-0.979,0.0,1000,0.0,True
+THR_APCER,all_pl - all,eval19 pooled loss 0.1,3,1.162,0.893,1.429,0.0,1000,0.0,True
+THR_HTER,all_pl - all,eval19 pooled loss 0.1,3,-0.121,-0.42,0.141,0.372,1000,1.0,False
+THR_BPCER,all_pl - all,eval19 pooled loss 0.2,3,-4.153,-5.199,-3.222,0.0,1000,0.0,True
+THR_APCER,all_pl - all,eval19 pooled loss 0.2,3,2.7,2.396,3.04,0.0,1000,0.0,True
+THR_HTER,all_pl - all,eval19 pooled loss 0.2,3,-0.727,-1.296,-0.22,0.01,1000,0.04,True

@@ -1,0 +1,22 @@
+# Python / environment
+.venv/
+__pycache__/
+*.pyc
+
+# Audio, caches, features and downloads (public datasets; not redistributed)
+data/*
+!data/splits/
+data/splits/*
+!data/splits/*.csv
+
+# Third-party code fetched at run time
+third_party/
+
+# Model weights and raw scores (large; scores go to the Zenodo archive)
+runs/**/*.pt
+runs/**/*.npz
+
+# Local scratch
+release/
+*.zip
+*.tar.gz

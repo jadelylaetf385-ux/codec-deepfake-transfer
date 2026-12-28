@@ -1,0 +1,13 @@
+python 3.11.9 (Windows 10)
+torch 2.14.1+cu126
+torchaudio 2.11.0+cu126
+transformers 5.27.1
+numpy 2.4.6
+scipy 1.17.1
+pandas 3.1.2
+scikit-learn 1.9.1
+soundfile 0.14.0
+matplotlib 3.11.2
+tqdm 4.70.2
+ffmpeg version 9.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers
+gpu NVIDIA GeForce MX330

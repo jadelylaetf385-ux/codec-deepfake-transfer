@@ -1,0 +1,11 @@
+# Install PyTorch first. CUDA 12.6 build (used here: NVIDIA MX330, sm_61):
+#   pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu126
+# (RTX 50-series GPUs need the cu128 build instead.)
+numpy
+scipy
+pandas
+soundfile
+scikit-learn
+tqdm
+matplotlib
+transformers

@@ -1,0 +1,48 @@
+group,contrast,test,diff_pp,ci_lo_pp,ci_hi_pp,p_boot,seeds,p_holm,significant_holm
+RQ1,no_NB - all,eval19 g711a,1.661,0.995,2.217,0.0,3,0.0,True
+RQ1,no_NB - all,eval19 gsm,1.75,1.171,2.429,0.0,3,0.0,True
+RQ1,no_NB - all,eval19 amrnb,2.167,1.629,2.881,0.0,3,0.0,True
+RQ1,no_WB - all,eval19 g722,-0.006,-0.441,0.522,0.79,3,1.0,False
+RQ1,no_WB - all,eval19 amrwb,0.572,0.042,0.971,0.034,3,0.306,False
+RQ1,no_VOIP - all,eval19 opus,-0.078,-0.757,0.421,0.646,3,1.0,False
+RQ1,no_VOIP - all,eval19 speex,0.917,-0.075,1.67,0.072,3,0.504,False
+RQ1,no_MEDIA - all,eval19 mp3,-0.306,-0.967,0.227,0.246,3,1.0,False
+RQ1,no_MEDIA - all,eval19 aac,-0.139,-0.681,0.369,0.608,3,1.0,False
+RQ1,no_NB - all,eval21,0.968,0.359,1.489,0.0,3,0.0,True
+RQ1,no_WB - all,eval21,-0.213,-0.611,0.096,0.152,3,0.912,False
+RQ1,no_VOIP - all,eval21,0.841,0.367,1.147,0.0,3,0.0,True
+RQ1,no_MEDIA - all,eval21,-0.067,-0.715,0.243,0.416,3,1.0,False
+RQ1,no_NB - all,itw,3.092,0.077,6.333,0.036,3,0.306,False
+RQ1,no_WB - all,itw,-1.467,-2.437,-0.182,0.03,3,0.3,False
+RQ1,no_VOIP - all,itw,3.675,1.292,5.701,0.0,3,0.0,True
+RQ1,no_MEDIA - all,itw,5.092,1.422,8.76,0.0,3,0.0,True
+RQ2,all_pl - all,eval19 clean loss 0.0,0.633,0.153,1.048,0.014,3,0.14,False
+RQ2,all_pl - all,eval19 amrnb loss 0.0,0.133,-0.195,0.686,0.334,3,1.0,False
+RQ2,all_pl - all,eval19 opus loss 0.0,0.233,-0.236,0.742,0.308,3,1.0,False
+RQ2,all_pl - all,eval19 clean loss 0.05,0.322,-0.089,0.818,0.142,3,1.0,False
+RQ2,all_pl - all,eval19 amrnb loss 0.05,0.106,-0.336,0.609,0.592,3,1.0,False
+RQ2,all_pl - all,eval19 opus loss 0.05,0.017,-0.509,0.426,0.884,3,1.0,False
+RQ2,all_pl - all,eval19 clean loss 0.1,0.067,-0.505,0.561,0.9,3,1.0,False
+RQ2,all_pl - all,eval19 amrnb loss 0.1,-0.361,-0.902,0.122,0.126,3,1.0,False
+RQ2,all_pl - all,eval19 opus loss 0.1,-0.122,-0.701,0.431,0.706,3,1.0,False
+RQ2,all_pl - all,eval19 clean loss 0.2,-0.989,-1.533,-0.443,0.0,3,0.0,True
+RQ2,all_pl - all,eval19 amrnb loss 0.2,-0.672,-1.167,-0.067,0.022,3,0.198,False
+RQ2,all_pl - all,eval19 opus loss 0.2,-1.356,-1.953,-0.808,0.0,3,0.0,True
+RQ4,no_NB - all,eval19 lp4k,1.0,0.394,1.532,0.0,3,0.0,True
+RQ4,no_NB_bw - no_NB,eval19 lp4k,-1.456,-2.004,-1.009,0.0,3,0.0,True
+RQ4,no_NB - all,eval19 tel,3.6,1.881,5.198,0.0,3,0.0,True
+RQ4,no_NB_bw - no_NB,eval19 tel,-0.017,-0.98,1.042,0.924,3,1.0,False
+RQ4,no_NB_bw - no_NB,eval19 g711a,-1.722,-2.345,-1.078,0.0,3,0.0,True
+RQ4,no_NB_bw - all,eval19 g711a,-0.061,-0.757,0.546,0.772,3,1.0,False
+RQ4,no_NB_bw - no_NB,eval19 gsm,-1.317,-1.991,-0.823,0.0,3,0.0,True
+RQ4,no_NB_bw - all,eval19 gsm,0.433,-0.252,1.09,0.242,3,0.856,False
+RQ4,no_NB_bw - no_NB,eval19 amrnb,-1.461,-2.025,-1.132,0.0,3,0.0,True
+RQ4,no_NB_bw - all,eval19 amrnb,0.706,0.161,1.271,0.008,3,0.048,True
+RQ4,no_NB_bw - no_NB,eval21,-0.603,-1.054,-0.164,0.01,3,0.05,False
+RQ4,no_NB_bw - all,eval21,0.365,-0.148,0.701,0.214,3,0.856,False
+RQ3,all - clean,eval21,-3.924,-4.829,-3.094,0.0,3,0.0,True
+RQ3,all_pl - clean,eval21,-3.737,-4.642,-2.959,0.0,3,0.0,True
+RQ3,all_pl - all,eval21,0.187,-0.28,0.544,0.538,3,0.538,False
+RQ3,all - clean,itw,-6.933,-11.942,-3.579,0.0,3,0.0,True
+RQ3,all_pl - clean,itw,-8.45,-14.5,-3.422,0.0,3,0.0,True
+RQ3,all_pl - all,itw,-1.517,-3.605,0.921,0.258,3,0.516,False

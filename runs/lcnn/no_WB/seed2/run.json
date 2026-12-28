@@ -1,0 +1,24 @@
+{
+  "detector": "lcnn",
+  "config": "no_WB",
+  "seed": 2,
+  "epochs": 20,
+  "bs": 24,
+  "accum": 1,
+  "lr": 0.0001,
+  "p_aug": 0.8,
+  "eval_bs": 32,
+  "workers": 2,
+  "amp": "auto",
+  "max_steps": 0,
+  "families": [
+    "NB",
+    "VOIP",
+    "MEDIA"
+  ],
+  "p_loss": 0.0,
+  "best_dev_eer": 0.031,
+  "params": 269826,
+  "torch": "2.14.1+cu126",
+  "gpu": "NVIDIA GeForce MX330"
+}
