@@ -1,0 +1,13 @@
+normalisation,kind,config,value_pct,seeds,diff_pp,ci_lo_pp,ci_hi_pp,p_boot,n_boot,p_holm,significant_holm
+raw,EER,all,7.489,3,,,,,,,
+raw,EER,no_NB,10.248,3,,,,,,,
+raw,EER,no_NB_bw,9.165,3,,,,,,,
+raw,contrast,no_NB - all,,3,2.759,2.197,3.4,0.0,1000.0,0.0,True
+raw,contrast,no_NB_bw - no_NB,,3,-1.083,-1.458,-0.801,0.0,1000.0,0.0,True
+raw,contrast,no_NB_bw - all,,3,1.676,1.267,2.087,0.0,1000.0,0.0,True
+per-condition z-norm,EER,all,4.603,3,,,,,,,
+per-condition z-norm,EER,no_NB,5.505,3,,,,,,,
+per-condition z-norm,EER,no_NB_bw,4.822,3,,,,,,,
+per-condition z-norm,contrast,no_NB - all,,3,0.902,0.626,1.301,0.0,1000.0,0.0,True
+per-condition z-norm,contrast,no_NB_bw - no_NB,,3,-0.683,-1.029,-0.34,0.0,1000.0,0.0,True
+per-condition z-norm,contrast,no_NB_bw - all,,3,0.219,0.079,0.508,0.0,1000.0,0.0,True
